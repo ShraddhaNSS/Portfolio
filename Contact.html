@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - Shraddha N</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: rgb(51, 3, 38);
+      color: beige;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+  text-align: center;
+  border: 1.5px solid rgb(250, 181, 232); /* Add this */
+  padding: 40px; /* Optional: adds space inside the border */
+  border-radius: 12px; /* Optional: rounded corners */
+}
+
+
+    .contact-info {
+      max-width: 400px;
+    }
+
+    .contact-info h1 {
+      color: rgb(133, 7, 216);
+      margin-bottom: 20px;
+    }
+
+    .contact-info p {
+      font-size: 1.3rem;
+      margin: 12px 0;
+    }
+
+    a {
+      color: rgb(250, 181, 232);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: chocolate;
+    }
+
+    .image-container img {
+      max-width: 300px;
+      border-radius: 12px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+      }
+
+      .contact-info p {
+        font-size: 1.1rem;
+      }
+
+      .image-container img {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="contact-info">
+      <h1>Contact Information</h1>
+      <p><strong>Email:</strong> <a href="mailto:nshraddha222@gmail.com">nshraddha222@gmail.com</a></p>
+      
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shraddha-nevase-526564258/" target="_blank">linkedin_profile</a></p>
+    </div>
+    <div class="image-container">
+      <img src="devgirl2.png" alt="Contact Image">
+    </div>
+  </div>
+</body>
+</html>
